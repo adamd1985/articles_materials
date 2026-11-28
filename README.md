@@ -1,9 +1,3 @@
----
-noteId: "49085dd0eb4211f18ec437c9e30a760e"
-tags: []
-
----
-
 # Financial Engineering Articles
 
 Collection of  notebooks and scripts related to financial engineering, quant-research and algo-trading.

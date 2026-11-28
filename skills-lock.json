@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "notebook-cli": {
+      "source": "jupyter-ai-contrib/nb-cli",
+      "commit": "14e6f94c73270db6a2d6a28d7eff764b8be99770",
+      "sourceType": "github",
+      "skillPath": "skills/notebook-cli/SKILL.md",
+      "computedHash": "4a403178c821172a56f386a954cd933a02c7ffd97e461d207abed9d684b0c54a"
+    }
+  }
+}
