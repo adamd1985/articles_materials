@@ -4,6 +4,7 @@ chapter5_arcticdb/
 logs/
 cache*/
 .ruff_*/
+.reviews/
 
 exports/
 copilot-instructions.md
