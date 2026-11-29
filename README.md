@@ -4,6 +4,7 @@ Collection of  notebooks and scripts related to financial engineering, quant-res
 
 ## Table of Contents
 
+- **Learning to Think Like a Quant: A Review of Hands-On Financial Trading with Python** [Github](https://github.com/adamd1985/articles_materials/blob/main/hands_on_financial_trading_review.ipynb).
 - **Can AI Explain It Better? Controlled Language, Cognitive Load and LLM Explanations** [Github](https://github.com/adamd1985/quant_research/blob/main/ai_explanation.ipynb) or [Kaggle](https://www.kaggle.com/code/addarm/can-ai-explain-it-better).
 - **Trading Correlation with Causation** [Github](https://github.com/adamd1985/quant_research/blob/main/trading_correlation_with_causation.ipynb) or [Kaggle](https://www.kaggle.com/code/addarm/trading-correlation-with-causation).
 - **Reading Sharpe as a Risk Target** [Github](https://github.com/adamd1985/quant_research/blob/main/sharpe_as_risk_target.ipynb) or [Kaggle](https://www.kaggle.com/code/addarm/sharpe-as-risk-target).

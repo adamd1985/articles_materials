@@ -131,7 +131,7 @@ No commits, exports, submissions or publication unless asked.
 
 - The notebook holds no plotting code. Render figures in a throwaway script (scratchpad, not the repo) at 150 dpi.
 - Save to `images/<name>_assets/fig<N>_<description>.png`. The banner is `images/<name>.png`.
-- Link each figure as a Markdown image: `![Alt](https://raw.githubusercontent.com/adamd1985/quant_research/refs/heads/main/images/<name>_assets/fig<N>_<description>.png)`.
+- Link each figure as a Markdown image: `![Alt](https://raw.githubusercontent.com/adamd1985/articles_materials/refs/heads/main/images/<name>_assets/fig<N>_<description>.png)`.
 - Links resolve after the user pushes. Say so in the final report.
 - Interpret every figure in the next paragraph, in numbers.
 
